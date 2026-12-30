@@ -95,7 +95,8 @@ namespace nfet
 
         std::cout << "取出 copies: " << printCopies << std::endl;
         std::cout << "取出 showSystemPrintUI: " << showSystemPrintUI << std::endl;
-        std::cout << "取出 showSystemPrintUI: " << showSystemPrintUI << std::endl;
+        std::cout << "width: " << width << std::endl;
+        std::cout << "height: " << height << std::endl;
         auto vJob = arguments->find(flutter::EncodableValue("job"));
         auto jobNum = vJob != arguments->end() ? std::get<int>(vJob->second) : -1;
         auto job = new PrintJob{&printing, jobNum};
